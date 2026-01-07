@@ -1,0 +1,22 @@
+
+CREATE DATABASE LaptopShopDB;
+GO
+USE LaptopShopDB;
+
+CREATE TABLE NhanVien(
+ MaNV INT IDENTITY PRIMARY KEY,
+ Username NVARCHAR(50),
+ Password NVARCHAR(50),
+ Role NVARCHAR(20)
+);
+
+CREATE TABLE Laptop(
+ MaLaptop INT IDENTITY PRIMARY KEY,
+ TenLaptop NVARCHAR(200),
+ Gia DECIMAL(18,0),
+ SoLuong INT,
+ MaHang INT,
+ MaLoai INT
+);
+
+INSERT INTO NhanVien VALUES('admin','123','Admin');
